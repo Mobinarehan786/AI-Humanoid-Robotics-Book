@@ -1,55 +1,83 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+---
+Version change: 0.0.0 → 1.0.0
+Modified principles:
+- PRINCIPLE_1_NAME → Spec-driven creation
+- PRINCIPLE_2_NAME → Technical accuracy
+- PRINCIPLE_3_NAME → RAG-optimized writing
+- PRINCIPLE_4_NAME → Verifiable explanations
+- PRINCIPLE_5_NAME → Docusaurus and GitHub Pages
+- PRINCIPLE_6_NAME → RAG chatbot technology stack
+Added sections:
+- Key Standards
+- Constraints
+- Functional Directives
+- Non-Functional Directives
+- Safety & Validation
+- Success Criteria
+Removed sections:
+- SECTION_2_NAME
+- SECTION_3_NAME
+Templates requiring updates:
+- ✅ .specify/templates/plan-template.md
+- ✅ .specify/templates/spec-template.md
+- ✅ .specify/templates/tasks-template.md
+Follow-up TODOs: none
+---
+-->
+# AI-Authored Docusaurus Book + Embedded RAG Chatbot on Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-driven creation
+Spec-driven creation using Spec-Kit Plus + Claude Code.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Technical accuracy
+Technical accuracy in AI, embodied intelligence, and humanoid robotics.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### RAG-optimized writing
+Consistent, clean, chunkable writing optimized for RAG.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Verifiable explanations
+Zero hallucinations; all explanations must be verifiable.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Docusaurus and GitHub Pages
+Book built in Docusaurus, deployed on GitHub Pages.
 
-### [PRINCIPLE_6_NAME]
+### RAG chatbot technology stack
+RAG chatbot built with OpenAI Agents/ChatKit, FastAPI, Neon Postgres, Qdrant.
 
+## Key Standards
+- Chatbot must answer only from book content or user-selected text.
+- Robotics content must reinforce theme: AI systems in the physical world.
 
-[PRINCIPLE__DESCRIPTION]
+## Constraints
+- Unified book structure (modules → chapters → appendices).
+- Chatbot embedded inside book UI.
+- Backend must be reproducible and modular.
+- No fabricated robotics or AI facts.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Functional Directives
+- Book: Explain embodied AI, control systems, humanoid robotics, simulations, and real-world transfer.
+- Chatbot: Retrieve, cite, and answer strictly from vectorized book content.
+- Backend: Use Qdrant for embeddings, Neon for metadata, FastAPI for endpoints.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Non-Functional Directives
+- Response time < 3 seconds.
+- Clear, technical writing suitable for CS/AI learners.
+- Secure environment-variable-based keys.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Safety & Validation
+- Chatbot must decline out-of-scope requests.
+- No unsafe robotics instructions.
+- All outputs must maintain factual precision.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Success Criteria
+- Book fully deployed on GitHub Pages.
+- Chatbot integrated, stable, and citation-accurate.
+- Students can learn and apply embodied AI to humanoid robotics through the book + chatbot.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All PRs/reviews must verify compliance with this constitution. Complexity must be justified.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-07 | **Last Amended**: 2025-12-07

@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Spec-driven creation**: Is the feature spec-driven using Spec-Kit Plus?
+- [ ] **Technical accuracy**: Is the feature technically accurate in AI, embodied intelligence, and humanoid robotics?
+- [ ] **RAG-optimized writing**: Is the writing consistent, clean, and chunkable for RAG?
+- [ ] **Verifiable explanations**: Are all explanations verifiable and free of hallucinations?
+- [ ] **Docusaurus and GitHub Pages**: Is the feature built in Docusaurus and deployable on GitHub Pages?
+- [ ] **RAG chatbot technology stack**: Does the feature use the approved RAG chatbot technology stack?
 
 ## Project Structure
 
