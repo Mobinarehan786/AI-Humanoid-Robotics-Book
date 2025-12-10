@@ -1,0 +1,3 @@
+fastapi
+uvicorn
+# Add other backend dependencies like psycopg2-binary for Postgres, qdrant-client, openai, etc.
